@@ -42,6 +42,13 @@ export default function Hero() {
             <span className="fc-title">런디캐스트</span>
             <span className="fc-sub">빨래 마르는 시각 예보</span>
           </div>
+          <div className="float-card card-mint">
+            <span className="fc-icon">
+              <img src="/sueopssok/icon.svg" alt="" width="30" height="30" />
+            </span>
+            <span className="fc-title">수업쏙</span>
+            <span className="fc-sub">수업 끝나면 한 번에 정리</span>
+          </div>
           <div className="float-dot dot-1"></div>
           <div className="float-dot dot-2"></div>
         </Reveal>
