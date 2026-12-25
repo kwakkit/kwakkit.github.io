@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>수업쏙 — 과외·레슨 선생님용 수업 관리 앱</title>
+<meta name="description" content="수업이 끝나면 버튼 하나. 남은 횟수, 수업 기록, 학부모 안내까지 한 번에 정리하는 과외·레슨 선생님용 앱을 만들고 있어요." />
+<link rel="canonical" href="https://kwakkit.github.io/sueopssok/" />
+<link rel="icon" type="image/svg+xml" href="/sueopssok/icon.svg" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" />
+<style>
+  :root {
+    --ink: #0b0e14;
+    --ink-soft: #5b6472;
+    --paper: #ffffff;
+    --paper-soft: #f4f6f8;
+    --line: #e5e8ec;
+    --accent: #17d7a0;
+    --accent-deep: #0a7d5c;
+    --accent-soft: #e6faf3;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #f1f3f6;
+      --ink-soft: #aeb6c2;
+      --paper: #12141a;
+      --paper-soft: #191c24;
+      --line: #262a34;
+      --accent-deep: #17d7a0;
+      --accent-soft: rgba(23, 215, 160, 0.14);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    line-height: 1.6;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+  h1, h2, h3, p { margin: 0; }
+  a { color: inherit; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  .top { padding-top: 18px; padding-bottom: 18px; }
+  .top a { font-weight: 700; text-decoration: none; color: var(--ink-soft); display: inline-block; padding: 8px 0; }
+  .hero { background: #0b0e14; color: #fff; padding: 56px 0; }
+  .hero .wrap { display: grid; gap: 36px; align-items: center; }
+  .hero img { width: 72px; height: 72px; display: block; margin-bottom: 20px; }
+  .state { display: inline-block; font-size: 14px; font-weight: 700; color: #17d7a0; margin-bottom: 8px; }
+  h1 { font-size: clamp(32px, 7vw, 48px); font-weight: 800; line-height: 1.2; letter-spacing: -0.03em; }
+  .hero p { margin-top: 14px; color: #b4bcc8; font-size: 17px; }
+  .mock { display: grid; gap: 10px; }
+  .card { border-radius: 18px; padding: 18px; background: #fff; color: #0b0e14; }
+  .card small { color: #5b6472; font-size: 13px; }
+  .card strong { display: block; font-size: 20px; }
+  .done { margin-top: 12px; border-radius: 999px; background: #17d7a0; color: #06231a; font-weight: 800; font-size: 18px; text-align: center; padding: 13px; }
+  .left { display: flex; justify-content: space-between; align-items: center; background: #e6faf3; }
+  section { padding: 56px 0; }
+  .soft { background: var(--paper-soft); }
+  h2 { font-size: clamp(24px, 5vw, 32px); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 20px; }
+  .grid { display: grid; gap: 14px; }
+  .box { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+  .box h3 { font-size: 18px; font-weight: 800; }
+  .box p, .plain { color: var(--ink-soft); margin-top: 6px; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--ink-soft); font-size: 14px; }
+  @media (min-width: 720px) {
+    .hero { padding: 80px 0; }
+    .hero .wrap { grid-template-columns: 1.1fr 0.9fr; gap: 56px; }
+    .grid { grid-template-columns: repeat(3, 1fr); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap top"><a href="/#projects">← 곽킷 프로젝트</a></div>
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <img src="/sueopssok/icon.svg" alt="수업쏙 앱 아이콘" />
+        <span class="state">만드는 중</span>
+        <h1>수업 끝.<br />나머지는 쏙.</h1>
+        <p>남은 횟수, 수업 기록, 학부모 안내까지<br />버튼 하나로 정리하는 과외·레슨 선생님용 앱</p>
+      </div>
+      <div class="mock" role="img" aria-label="화면 예시: 수업 끝을 누르면 남은 수업이 2회에서 1회로 줄어듭니다">
+        <div class="card"><small>15:00 ~ 15:50 · 피아노</small><strong>김하늘</strong><div class="done">✓ 수업 끝</div></div>
+        <div class="card left"><span>남은 수업</span><strong>2회 → 1회</strong></div>
+      </div>
+    </div>
+  </div>
+  <section class="soft">
+    <div class="wrap">
+      <h2>수업이 끝나면 하던 일 셋</h2>
+      <div class="grid">
+        <div class="box"><h3>횟수 세기</h3><p>'수업 끝'을 누르면 남은 횟수가 바로 줄어요.</p></div>
+        <div class="box"><h3>안내 글 쓰기</h3><p>오늘 배운 것과 숙제를 넣어 앱이 글을 써요. 보내기만 하면 됩니다.</p></div>
+        <div class="box"><h3>수강료와 보강 챙기기</h3><p>챙길 때가 되면 알려 주고, 보강 날짜는 링크로 고르게 해요.</p></div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <h2>학부모는 앱을 깔지 않아요</h2>
+      <p class="plain">링크 하나로 남은 수업과 지난 기록을 볼 수 있게 만들고 있어요. 수강료는 지금처럼 선생님 계좌로 직접 받습니다.</p>
+    </div>
+  </section>
+  <section class="soft">
+    <div class="wrap">
+      <h2>언제 쓸 수 있나요?</h2>
+      <p class="plain">안드로이드 앱과 웹을 먼저 내고, 안정되면 아이폰 앱을 냅니다. 날짜가 정해지면 이 페이지에 알릴게요.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">화면은 예시이며 나올 때 달라질 수 있어요. · 곽킷(kwakkit)</div></footer>
+</body>
+</html>

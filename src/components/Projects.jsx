@@ -31,6 +31,17 @@ const PROJECTS = [
     desc: '지금 널면 몇 시에 마를까? 날씨로 빨래가 마르는 시각을 예측하고, 비 오기 전에 걷으라고 알려주는 빨래 날씨 앱.',
     tags: ['Flutter', 'Supabase', 'Android'],
   },
+  {
+    accent: '#17D7A0',
+    accentSoft: '#E6FAF3',
+    icon: <img src="/sueopssok/icon.svg" alt="" width="44" height="44" />,
+    status: '만드는 중',
+    statusClass: 'status-dev',
+    title: '수업쏙',
+    desc: '수업이 끝나면 버튼 하나. 남은 횟수, 수업 기록, 학부모 안내까지 한 번에 정리하는 과외·레슨 선생님용 앱.',
+    tags: ['React', 'Capacitor', 'Android'],
+    href: '/sueopssok/',
+  },
 ];
 
 export default function Projects() {
@@ -63,7 +74,7 @@ export default function Projects() {
                   </li>
                 ))}
               </ul>
-              <a className="project-link" href="#">
+              <a className="project-link" href={project.href ?? '#'}>
                 자세히 보기 <span aria-hidden="true">→</span>
               </a>
             </Reveal>
